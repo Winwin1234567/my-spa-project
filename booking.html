@@ -1,0 +1,325 @@
+<html lang="en">
+<head> 
+    <title>Spa Body Healing</title> 
+    <link rel="stylesheet" href="code/bootstrap.min.css">
+	   <link rel="stylesheet" href="style.css">
+	   <link rel="stylesheet" href="style1.css">
+	   <link rel="stylesheet" href="style2.css">
+
+	   
+</head>
+<style>
+.clicker {
+
+background-color:blue;
+outline:none;
+cursor:pointer;
+}
+
+.hiddendiv{
+display:none;
+
+
+}
+
+.clicker:focus + .hiddendiv{
+display:block;
+}
+#proceed {
+  display: none;
+}
+#proceed1 {
+  display: none;
+}
+
+</style>
+
+<body>
+<main>
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Fourth navbar example">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Healing Spa</a>
+	  <img src="img/spalogo.png" class="pulsate-fwd img-thumbnail  bg-primary " style="width:50px;"/>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample04" aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsExample04">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item">
+            <a class="nav-link text-white" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="service.html">Our Great Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white " href="pricing.html">Prices</a>
+          </li>
+		  
+		   <li class="nav-item">
+		  
+            <a class="nav-link text-white" href="Signin.html">Register</a>
+			
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle " href="#" data-bs-toggle="dropdown" aria-expanded="false">See More</a>
+            <ul class="dropdown-menu bg-dark">
+              <li><a class="dropdown-item text-info vibrate-1" href="gallery.html">Our Gallery</a></li>
+              <li><a class="dropdown-item text-warning btn btn-outline-light" href="booking.html">Book here</a></li>
+              <li><a class="dropdown-item text-info" href="about.html">About us</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search">
+        </form>
+      </div> 
+    </div>
+  </nav>
+ </main>
+ 
+ 
+ 
+ <div class="row">
+ <div class="col-sm-4">
+ </div>
+ 
+ <div class="col-sm-4 bg-info">
+<div class="text-center"><img src="img/booking.png" class="rounded"  style="width:50px;"></div>
+ <form>
+ 
+ <div class="form-floating mb-3 mt-3">
+  <input type="text" class="form-control" id="floatingInput" placeholder="name@example.com" required>
+  <label for="floatingInput">Name</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="Password" class="form-control" id="floatingPassword" placeholder="Password" required>
+  <label for="floatingPassword">Password</label>
+</div>
+<div class="form-floating mb-3">
+  
+  <input type="date" name="begin"
+        placeholder="dd-mm-yyyy" value=""
+        min="1997-01-01" max="2030-12-31" class="form-control" id="date" placeholder="date" required>  
+  <label for="date">Date</label>
+</div>
+
+<div class=" mb-3">
+<label for="service">Services</label>
+  
+
+
+   <select class="form-select form-select-lg" aria-label=".form-select-sm example">
+<option value="head massage">head massage and spa</option>
+  <option value="face massage">face massage and spa</option>
+  <option value="body massage">body massage and spa</option>
+  <option value="leg massage">Leg massage and spa</option>
+  <option value="feet massage">feet massage and spa</option>
+</select>
+  
+</div>  
+
+  
+   <button type="submit" class="btn btn-primary">Sign in</button><p>Attention!Please sign in and wait here for 7 seconds to gain lucky draw promotion!</p>
+   </form>
+<p class="proceed6">Please wait here again until you gain lucky draw! <img src="img/loader.gif" class="rounded proceed5" style="width:50px;"></p>
+  <p class="proceed7">Done!</p>
+  <!-- Button trigger modal -->
+  
+<button type="button" class="btn btn-primary btn-lg" id="proceed1"  data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Lucky draw button
+</button>
+
+
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">lucky draw</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        
+		<p class="proceed3">We are processing now...........Please wait here again!.<img src="img/giff.gif" class="rounded proceed2" style="width:100px;"></p>
+		<p class="proceed4">Done!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+       
+		<!-- Button trigger modal -->
+  
+<button type="button" class="btn btn-primary btn-lg" id="proceed" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+  Press here again!
+  
+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5 text-pop-up-top text-danger" id="exampleModalLabel">Winner!</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="vibrate-1 text-success">Congratulation!You have been selected for happy ending for free.Thank you!</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+		<!-- Button trigger modal -->
+  
+<button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+  booking completed.
+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+<div class="col-sm-4">
+ </div>
+
+ </div>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <div class="b-example-divider"></div>
+ <div class="container">
+  <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+    <div class="col-md-4 d-flex align-items-center">
+      <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1">
+        <svg class="bi" width="30" height="24"><use xlink:href="#bootstrap"/></svg>
+      </a>
+      <span class="mb-3 mb-md-0 text-body-secondary">&copy; 2024 Spa Service Company, Inc</span>
+    </div>
+
+    <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#twitter"/></svg></a></li>
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"/></svg></a></li>
+      <li class="ms-3"><a class="text-body-secondary" href="#"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"/></svg></a></li>
+    </ul>
+  </footer>
+</div>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+  <script src="code/jquery.min.js"></script>
+  <script src="code/popper.min.js"></script>
+  <script src="code/bootstrap.min.js"></script>
+  	   
+	   <script>
+	   $(document).ready(function() {
+	  
+	 setTimeout(function() {
+    $(".proceed5").hide();
+  }, 0);
+      
+      setTimeout(function() {
+    $(".proceed6").hide();
+  }, 0); 
+	   
+   setTimeout(function() {
+    $(".proceed7").hide();
+  }, 0);
+  setTimeout(function() {
+    $(".proceed7").show();
+  }, 14000);
+  
+    setTimeout(function() {
+    $(".proceed5").show();
+  }, 7000);
+      
+      setTimeout(function() {
+    $(".proceed6").show();
+  }, 7000);
+        
+  setTimeout(function() {
+    $(".proceed7").hide();
+  }, 7000);
+  
+  
+    setTimeout(function() {
+    $(".proceed5").hide();
+  }, 14000);
+      
+      setTimeout(function() {
+    $(".proceed6").hide();
+  }, 14000);
+  
+  
+  
+     
+   
+  setTimeout(function() {
+    $("#proceed1").hide();
+  }, 7000);
+  setTimeout(function() {
+    $("#proceed1").show();
+  }, 14000);
+  
+  setTimeout(function() {
+    $(".proceed5").hide();
+  }, 19000);
+  setTimeout(function() {
+    $(".proceed6").hide();
+  }, 19000);
+    setTimeout(function() {
+    $("#proceed1").hide();
+  }, 21000);
+  setTimeout(function() {
+    $(".proceed7").hide();
+  }, 21000);
+  
+  
+  
+  
+  
+  setTimeout(function() {
+    $(".proceed2").hide();
+  }, 18500);
+  setTimeout(function() {
+    $(".proceed3").hide();
+  }, 18500);
+    setTimeout(function() {
+    $(".proceed4").hide();
+  }, 7000);
+  setTimeout(function() {
+    $(".proceed4").show();
+  }, 19000);
+	   
+  setTimeout(function() {
+    $("#proceed").show();
+  }, 19000);
+  
+  
+});
+
+	   </script>
+  
+</body>
+</html>
+
